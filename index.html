@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <meta
+      http-equiv="X-Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <title>Hello from Electron renderer!</title>
+    <link rel="stylesheet" type="text/css" href="./style.css">
+  </head>
+  <body>
+    <h1 id="title">CTF</h1>
+    <input type="number" id="temp1" placeholder="enter your temp."/>
+    <br>
+    <button id="sumbitb"></button>
+    <button id="tempchange"></button>
+    <h1 id="result">0</h1>
+    <p id="info"></p>
+  </body>
+  <script src="./renderer.js"></script>
+</html>
