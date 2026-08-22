@@ -1,0 +1,51 @@
+body {
+    color: antiquewhite;
+    background: rgba(0, 0, 0, 0); 
+    background-image: url(tempbg.png);
+    background-size: 100% 122%;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+#title{
+    padding-top: 5%;
+}
+
+#temp1{
+    background-image: url(tempinput.png);
+    background-size: 100% 100%;
+    background-color: transparent;
+    border: none;
+    text-align: center;
+    margin-top: 10%;
+    width: 70%;
+    height: 100px;
+    font-size: 45px;
+    padding: 10px;
+}
+
+#sumbitb{
+    background-image: url(sumbitButton.png);
+    background-size: 100% 100%;
+    background-color: transparent;
+    border: none;
+    width: 30%;
+    height: 75px;
+}
+#tempchange{
+    background-image: url(formatButton.png);
+    background-size: 100% 100%;
+    background-color: transparent;
+    border: none;
+    width: 30%;
+    height: 75px;
+    margin-top: 5%;
+}
+
+#result{
+    padding-top: 20px;
+}
+
+#info{
+    position: absolute; bottom: 0;
+}
